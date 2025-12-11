@@ -1,0 +1,29 @@
+GET http://127.0.0.1:8000/products/list-create
+
+###
+### Create a Product
+POST http://localhost:8000/products/list-create HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY1MzYwMTI3LCJpYXQiOjE3NjUzNTk4MjcsImp0aSI6ImMxOWI4OWY2OGNkZjQyOTlhZTA3NjUxNmY2MTIxMmY5IiwidXNlcl9pZCI6IjIifQ.3POxmwrNf-_8gxAiKUzKZ75HAt09UfrPyIAfijYWJcE
+
+{
+  "name": "Watch",
+  "description": "This watch is very comfortable",
+  "price": 100,
+  "stock": 34
+}
+
+###
+POST http://localhost:8000/api/token/ HTTP/1.1
+Authorization: Token 1234567890abcdef1234567890abcdef
+Content-Type: application/json
+
+{
+  "username" : "abbas",
+  "password" : "test"
+}
+###
+
+GET http://localhost:8000/orders/user/ HTTP/1.1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY1MzYxMDYzLCJpYXQiOjE3NjUzNjA3NjMsImp0aSI6ImQzNmQ3ZjAxMmY4OTQ2M2Q4NTg3ZjBlNTU5YmJjOGMxIiwidXNlcl9pZCI6IjIifQ.y01dm4bjw6c27Bh4T7sSGTHMGtwQPwxbNIcXM5IE0n0
